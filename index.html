@@ -9,46 +9,348 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-      <!-- nav bar -->
-       <nav class="navbar navbar-expand-lg">
-  <div class="container">
-    <a class="navbar-brand fs-1" href="#" id="nav">
-     Vanilla</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active text-primary" aria-current="page" href="#">HOME</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">SERVICES</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" aria-disabled="true">FEATURE</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" aria-disabled="true">TEAM</a>
-        </li><li class="nav-item">
-          <a class="nav-link" aria-disabled="true">TESTIMONIAL</a>
-        </li><li class="nav-item">
-          <a class="nav-link" aria-disabled="true">PRICING</a>
-        </li><li class="nav-item">
-          <a class="nav-link" aria-disabled="true">CONTACT</a>
-        </li>
-      </ul>
-      <button type="button" class="btn btn-outline-primary" id="faq">FAQ</button>
+     <!-- navbar -->
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container"> 
+      <!-- <a class="navbar-brand" href="#" >Vanilla</a> -->
+      <img src="https://preview.uideck.com/items/vanilla/assets/img/logo.png" alt="Logo" style="width:150px;">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0  gap-4">
+          <br>
+           <li class="nav-item">
+            <a class="nav-link active text-primary" aria-current="page" href="#">HOME</a>
+          </li> 
+          <li class="nav-item">
+            <a class="nav-link active text-secondary" href="#">SERVICES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-secondary">FEATURE</a>
+          </li>
+          <li class="nav-item" id="team">
+            <a class="nav-link active text-secondary">TEAM</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-secondary">TESTIMONIAL</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-secondary">PRICING</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-secondary">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+      <button type="button" class="btn btn-outline-primary rounded-pill" style="width: 80px;">FAQ</button>
+    </div>
+  </nav>
+  <!-- navbar end -->
+   <!-- head saction -->
+    <section class="head-section" style="margin-top: 100px;">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="">
+            <h1 class="text-center" id="head">Super Simple Bootstrap HTML5 Template</h1>
+                 <h1 class="text-center" id="section"> for Business, SaaS and Apps </h1>
+            <br>
+            <div class="text-center">
+            <button type="button" class=" rounded-pill px-4 py-2 me-2" id="download">Download Now</button></div>
+          </div>  
+        </div>
+      </div>
+      <div class="text-center">
+            <img src="https://preview.uideck.com/items/vanilla/assets/img/hero.svg" alt="Header Image" class="img-fluid">
+          </div>
+    </section>
+    <!-- head section end -->
+     <!-- services section -->
+     <!-- heading -->
+    <h2 class="text-center" id="heading">Our Services</h2>
+    <section class="services-section" style="margin-top: 100px;">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-cogs fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3"> WEB DEVELOPMENT</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-chart-simple fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3">GRAPHIC DESIGN</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-briefcase fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3">BUSINESS BRANDING</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                 labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-palette fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3">CONTANT WRITING</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-mobile-screen fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3">APP DEVELOPMENT</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="service-box p-4">
+              <i class="fa-solid fa-layer-group fa-3x mb-3 text-primary"></i>
+              <h5 class="mb-3">DIGITAL MARKETING</h5>
+              <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services section end -->
+     <!-- left side text section right side image section -->
+      <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left Side Content -->
+        <div class="col-lg-6 col-md-12">
+          <h2>Learn More About Us</h2>
+          <div class="row">
+            <div class="col-sm-6">
+              <div class="icon-box">
+                <i class="fa-solid fa-layer-group fa-3x mb-3 text-primary"></i>
+                <h5>Bootstrap 4</h5>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam tempora quidem vel sint.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="icon-box">
+                <i class="fa-solid fa-briefcase fa-3x mb-3 text-primary"></i>
+                <h5>100% Free</h5>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam tempora quidem vel sint.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="icon-box">
+                <i class="fa-solid fa-cogs fa-3x mb-3 text-primary"></i>
+                <h5>Responsive</h5>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam tempora quidem vel sint.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="icon-box">
+                <i class="fa-solid fa-leaf"></i>
+                <h5>Easy to Use</h5>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam tempora quidem vel sint.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side Image -->
+        <div class="col-lg-6 col-md-12 about-img">
+          <img src="https://preview.uideck.com/items/vanilla/assets/img/feature/img-1.jpg" alt="About Image">
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <!-- left side text section right side image section end -->
+   <!-- cards section -->
+    <h2 class="text-center text-secondary fw-bold" id="heading">Our Team</h2>
+    <br>
+    <div class="container">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="https://preview.uideck.com/items/vanilla/assets/img/team/team-01.jpg" class="card-img-top" alt="profile">
+      <div class="card-body">
+        <h5 class=" text-center card-title fw-bold ">RAFAEL BASILLA</h5>
+        <p class=" text-center card-text">Front-end Developer</p>
+      </div>
     </div>
   </div>
-</nav>
-<!-- Hero Section -->
-    <div class="container">
-    <h2 class="head-title">Super Simple Bootstrap HTML5 Template<br><h2 class="head-title2">For Business, SaaS and Apps</h2></h2>
-    <button type="button" class="btn btn-primary btn-lg" id="download">Download now</button>
-     <img src="https://preview.uideck.com/items/vanilla/assets/img/hero.svg" alt="img" id="img">
+  <div class="col">
+    <div class="card">
+      <img src="https://preview.uideck.com/items/vanilla/assets/img/team/team-02.jpg" class="card-img-top" alt="profile">
+      <div class="card-body">
+        <h5 class=" text-center card-title fw-bold">RENEE FLECK</h5>
+        <p class=" text-center card-text">Product Designer</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://preview.uideck.com/items/vanilla/assets/img/team/team-03.jpg" class="card-img-top" alt="profile">
+      <div class="card-body">
+        <h5 class=" text-center card-title fw-bold">PAUL KOWALSY</h5>
+        <p class=" text-center card-text">Lead Designer</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- cards section end -->
+ <!-- info cards -->
+   <div class="container mt-4">
+  <div class="row">
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card">
+        <div class="card-header text-center text-primary fw-bold">Basic</div>
+        <br>
+        <div class="card-body">
+          <h5 class="card-title text-center">$12.90/ Month</h5>
+          <br>
+          <p class="card-text text-center">Up to 5 projects</p>
+          <p class="card-text text-center">Up to 10 collabrators</p>
+          <p class="card-text text-center">2gb of storage</p>
+          <br>
+          <br>
+          <br>
+           <div class="text-center">
+            <br>
+            <button type="button" class="btn btn-primary">Primary</button>
+            </div>
+        </div>
+      </div>
     </div>
 
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card">
+        <div class="card-header text-center text-primary fw-bold">Profesional</div>
+        <br>
+        <div class="card-body">
+          <h5 class="card-title text-center">$49.90/ Month</h5>
+          <br>
+          <p class="card-text text-center">Up to 10 projects</p>
+           <p class="card-text text-center">Up to 20 collabrators</p>
+            <p class="card-text text-center">10gb of storage</p>
+            <p class="card-text text-center">Real-time collabration</p>
+            <br>
+            <br>
+             <div class="text-center">
+            <button type="button" class="btn btn-primary">Primary</button>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-sm-6 mb-3">
+      <div class="card">
+        <div class="card-header text-center text-primary fw-bold">Expert</div>
+        <br>
+        <div class="card-body">
+          <h5 class="card-title text-center">$89.90/ Month</h5>
+          <br>
+          <p class="card-text text-center">unlimited projects</p>
+            <p class="card-text text-center">Unlimited collabrators</p>
+           <p class="card-text text-center">Unlimited of storage</p>
+           <p class="card-text text-center">Real-time collabration</p>
+           <p class="card-text text-center">24x7 Support</p>
+           <div class="text-center">
+            <button type="button" class="btn btn-primary">Primary</button>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+ <!-- info cards end -->
+  <!-- contact -->
+   <section class="contact-section">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-container">
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <h3>Contact Form</h3>
+        <form action="#">
+          <div class="form-group">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+          </div>
+          <input type="text" placeholder="Subject" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <p>Skopje, Macedonia</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <p>email@gmail.com<br>tomsalinier@gmail.com</p>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <p>+42 374 5967<br>+99 123 5967</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- contact end -->
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section logo-section">
+        <h2 class="logo"><i class="fa-solid fa-droplet"></i> Vanilla</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam excepturi quasi, ipsam voluptatem.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">Press Releases</a></li>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Strategy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>About</h3>
+        <ul>
+          <li><a href="#">Career</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Clients</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Find us on</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright © 2023 Uldeck All Rights Reserved</p>
+    </div>
+  </footer>
+  <!-- footer end -->
+
+   
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
